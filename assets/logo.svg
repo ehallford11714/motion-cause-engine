@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="MotionCause Engine">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#111827"/>
+  <circle cx="64" cy="28" r="10" fill="#F43F5E"/>
+  <path d="M64 38v28M64 66l-22 28M64 66l22 28M42 52h44" stroke="url(#g)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 96c12-8 24 4 36-6s24 2 36-8" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M32 108c14-6 26 6 40-4s22 0 32-6" fill="none" stroke="#FB7185" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+</svg>

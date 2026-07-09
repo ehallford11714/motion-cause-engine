@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motioncause"
+version = "0.1.0"
+description = "MotionCause Engine — organic face + humanoid limb motion from causal H·V·drift loop"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ephraim Hallford" }]
+keywords = ["motion", "causal", "humanoid", "face", "world-model", "drift"]
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python-headless>=4.8",
+]
+
+[project.optional-dependencies]
+# Path-depend on sibling NextFrameSeq for thin re-exports of full suite
+nextframeseq = []  # install separately: pip install -e ../NextFrameSeq
+infill = ["diffusers>=0.27", "transformers>=4.38", "torch>=2.1", "accelerate>=0.27"]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+all = ["motioncause[infill,dev]"]
+
+[project.scripts]
+motioncause = "motioncause.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
